@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narendar | Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2 class="logo">Narendar</h2>
+
+    <div class="menu" onclick="toggleMenu()">☰</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+    <div class="hero-content" data-aos="fade-up">
+        <span class="hero-badge">🚀 Aspiring Software Engineer</span>
+
+        <h1>
+            Hi, I'm <span>Narendar</span><br>
+            I build <span class="gradient-text">modern web applications</span>
+        </h1>
+
+        <p class="typing"></p>
+
+        <div class="hero-btns">
+            <button onclick="scrollToContact()">Hire Me</button>
+            <a href="assets/Narendar_Resume.pdf" download class="resume-btn">
+                Download Resume
+            </a>
+        </div>
+
+        <div class="socials">
+            <a href="#" title="GitHub">🐙</a>
+            <a href="#" title="LinkedIn">💼</a>
+            <a href="#" title="Email">📧</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- About -->
+<section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>
+        I’m a passionate software engineering student focused on building
+        real-world web applications using the MERN stack.
+        I enjoy solving problems and creating clean, user-friendly interfaces.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" data-aos="fade-left">
+    <h2>Skills</h2>
+    <div class="skills-container">
+        <div class="skill">Java</div>
+        <div class="skill">C</div>
+        <div class="skill">SQL</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">MongoDB</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<!--coding profiles-->
+<section id="coding-profiles" data-aos="fade-up">
+    <h2>Coding Profiles</h2>
+
+    <div class="coding-container">
+        <a href="https://leetcode.com/your_username" target="_blank" class="coding-card">
+            🟨 LeetCode
+            <span>500+ Problems</span>
+        </a>
+
+        <a href="https://codeforces.com/profile/your_username" target="_blank" class="coding-card">
+            🔵 Codeforces
+            <span>Rating: 1200+</span>
+        </a>
+
+        <a href="https://www.codechef.com/users/your_username" target="_blank" class="coding-card">
+            🟠 CodeChef
+            <span>3★ Coder</span>
+        </a>
+
+        <a href="https://www.hackerrank.com/your_username" target="_blank" class="coding-card">
+            🟢 HackerRank
+            <span>Problem Solving</span>
+        </a>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 data-aos="fade-right">Projects</h2>
+
+    <div class="projects-container">
+        <div class="project-card" data-aos="flip-left">
+            <img src="assets/project1.png" alt="Plastic Waste Management">
+            <h3>Plastic Waste Management System</h3>
+            <p>
+                MERN-based platform where users report plastic waste
+                and agencies mark it as collected.
+            </p>
+        </div>
+
+        <div class="project-card" data-aos="flip-right">
+            <img src="assets/project2.png" alt="Portfolio Website">
+            <h3>Personal Portfolio</h3>
+            <p>
+                Responsive portfolio website using HTML, CSS, and JavaScript.
+            </p>
+        </div>
+        <div class="project-card" data-aos="flip-right">
+            <img src="assets/project3.png" alt="Student Management">
+            <h3>Student Management System</h3>
+            <p>
+                Fullstack Java application for managing student data and performance.
+            </p>
+        </div>
+        <div class="project-card" data-aos="flip-right">
+            <img src="assets/project3.png" alt="Student Management">
+            <h3>Student Management System</h3>
+            <p>
+                Fullstack Java application for managing student data and performance.
+            </p>
+        </div>
+        <div class="project-card" data-aos="flip-right">
+            <img src="assets/project3.png" alt="Student Management">
+            <h3>Student Management System</h3>
+            <p>
+                Fullstack Java application for managing student data and performance.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" data-aos="fade-up">
+    <h2>Contact Me</h2>
+
+    <p>
+        📧 Email:
+        <a href="mailto:narendar@email.com">
+            narendar@email.com
+        </a>
+    </p>
+
+    <p>
+        🐙 GitHub:
+        <a href="https://github.com/narendar" target="_blank">
+            github.com/narendar
+        </a>
+    </p>
+
+    <p>
+        💼 LinkedIn:
+        <a href="https://www.linkedin.com/in/narendar" target="_blank">
+            linkedin.com/in/narendar
+        </a>
+    </p>
+</section>
+
+
+<!-- JS -->
+<script src="script.js"></script>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+
+</body>
+</html>
